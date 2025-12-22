@@ -1,3 +1,4 @@
+
 import type { PortfolioData } from '../types';
 // FIX: Replaced missing react-icons with suitable alternatives to resolve import errors.
 import {
@@ -81,9 +82,29 @@ export const portfolioData: PortfolioData = {
       stack: ['PHP', 'MySQL', 'HTML', 'CSS', 'JavaScript'],
       metrics: ['10+ features implemented', 'Queries under 20ms'],
       githubUrl: 'https://github.com/Dheeraj-2022'
+    },
+    {
+      title: 'AIOps Log Sentinel: Real-Time Anomaly Detection',
+      image: 'https://picsum.photos/seed/aiops/800/600',
+      description: 'A high-scale observability pipeline that ingests distributed system logs, using GenAI to detect "zero-day" anomalies and security threats before they impact SLAs.',
+      stack: ['Kubernetes', 'Terraform', 'Python', 'OpenTelemetry', 'Prometheus', 'GenAI'],
+      metrics: ['10k+ events/sec processed', '94% reduction in MTTD'],
+      githubUrl: 'https://github.com/Dheeraj-2022'
     }
   ],
   experience: [
+    {
+      role: 'Artificial Intelligence Researcher',
+      company: 'Singularity Research',
+      duration: 'Nov 2025 - Present',
+      logo: 'https://picsum.photos/seed/singularity/100',
+      achievements: [
+        'Contribute to resolving AI/ML-related GitHub issues, fixing bugs and improving code reliability across research prototypes.',
+        'Assist in evaluating model outputs and running small LLM experiments to validate fixes and behaviour.',
+        'Improve RAG or embedding components by troubleshooting errors and optimizing configurations when issues arise.',
+        'Support maintainers by refining prompts, documentation, and test cases linked to open research tasks.'
+      ]
+    },
     {
       role: 'Software Engineering Apprentice',
       company: 'Siemens',
